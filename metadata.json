@@ -1,0 +1,6 @@
+{
+  "name": "Tournament Manager",
+  "description": "Automated league and final match tournament scheduler, rankings and points engine, and final match generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
